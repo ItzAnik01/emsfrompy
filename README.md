@@ -52,3 +52,42 @@ CREATE TABLE employees (
     position VARCHAR(100) NOT NULL,
     salary DECIMAL(10,2) NOT NULL
 );
+
+📌 How It Works
+
+The app connects to a MySQL database on startup
+
+Employee data is displayed using a TreeView
+
+Selecting a row auto-fills the input fields
+
+Buttons perform database operations instantly
+
+Database connection safely closes on exit
+
+🔐 Validation & Safety
+
+Empty fields are not allowed
+
+Salary must be a valid non-negative number
+
+Delete action requires confirmation
+
+Database connection errors are handled gracefully
+
+📈 Future Improvements
+
+🔍 Search & filter employees
+
+📊 Salary analytics
+
+👤 User authentication
+
+📦 Export to CSV / Excel
+
+🌙 Dark mode UI
+
+👨‍💻 Author
+
+Anik
+Python | GUI Development | Database Applications
