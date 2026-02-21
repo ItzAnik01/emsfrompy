@@ -37,22 +37,6 @@ This application provides a clean and modern GUI to manage employee records with
 
 ---
 
-## 🧩 Database Structure
-
-Create the database and table before running the app:
-
-```sql
-CREATE DATABASE employee_management_db;
-
-USE employee_management_db;
-
-CREATE TABLE employees (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100) NOT NULL,
-    position VARCHAR(100) NOT NULL,
-    salary DECIMAL(10,2) NOT NULL
-);
-
 📌 How It Works
 
 The app connects to a MySQL database on startup
@@ -91,3 +75,20 @@ Database connection errors are handled gracefully
 
 Anik
 Python | GUI Development | Database Applications
+
+## 🧩 Database Structure
+
+Create the database and table before running the app:
+
+```sql
+CREATE DATABASE employee_management_db;
+
+USE employee_management_db;
+
+CREATE TABLE employees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    position VARCHAR(100) NOT NULL,
+    salary DECIMAL(10,2) NOT NULL
+);
+
